@@ -1,0 +1,198 @@
+
+[
+  {
+    "hotel": {
+      "name": "The Grand Chennai",
+      "chain": "Independent",
+      "propertyType": "Luxury Hotel",
+      "starRating": 5,
+      "location": { "city": "Chennai", "cityCode": "MAA", "state": "Tamil Nadu", "country": "India" },
+      "amenities": ["WiFi", "Pool", "Restaurant"]
+    },
+    "stay": { "checkInDate": "2026-12-10", "checkOutDate": "2026-12-12", "nights": 2 },
+    "room": { "type": "Deluxe Room", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 4500, "totalRate": 10620, "taxesAndFees": 1620, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Bangalore Palace Hotel",
+      "chain": "Independent",
+      "propertyType": "Business Hotel",
+      "starRating": 4,
+      "location": { "city": "Bangalore", "cityCode": "BLR", "state": "Karnataka", "country": "India" },
+      "amenities": ["WiFi", "Gym", "Restaurant"]
+    },
+    "stay": { "checkInDate": "2026-12-15", "checkOutDate": "2026-12-18", "nights": 3 },
+    "room": { "type": "Executive Room", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 3800, "totalRate": 13452, "taxesAndFees": 2052, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Ooty Mountain Resort",
+      "chain": "Independent",
+      "propertyType": "Resort",
+      "starRating": 5,
+      "location": { "city": "Ooty", "cityCode": "OYO", "state": "Tamil Nadu", "country": "India" },
+      "amenities": ["WiFi", "Garden", "Restaurant"]
+    },
+    "stay": { "checkInDate": "2026-12-20", "checkOutDate": "2026-12-22", "nights": 2 },
+    "room": { "type": "Mountain View Room", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 5200, "totalRate": 12272, "taxesAndFees": 1872, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Coimbatore Comfort Inn",
+      "chain": "Independent",
+      "propertyType": "Hotel",
+      "starRating": 3,
+      "location": { "city": "Coimbatore", "cityCode": "CJB", "state": "Tamil Nadu", "country": "India" },
+      "amenities": ["WiFi", "Parking", "Restaurant"]
+    },
+    "stay": { "checkInDate": "2026-12-25", "checkOutDate": "2026-12-27", "nights": 2 },
+    "room": { "type": "Standard Room", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 2200, "totalRate": 5192, "taxesAndFees": 792, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Mysore Royal Residency",
+      "chain": "Independent",
+      "propertyType": "Heritage Hotel",
+      "starRating": 4,
+      "location": { "city": "Mysore", "cityCode": "MYQ", "state": "Karnataka", "country": "India" },
+      "amenities": ["WiFi", "Garden", "Parking"]
+    },
+    "stay": { "checkInDate": "2026-12-11", "checkOutDate": "2026-12-13", "nights": 2 },
+    "room": { "type": "Royal Suite", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 4100, "totalRate": 9676, "taxesAndFees": 1476, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Marina Beach Stay",
+      "chain": "Independent",
+      "propertyType": "Beach Hotel",
+      "starRating": 3,
+      "location": { "city": "Pondicherry", "cityCode": "PNY", "state": "Puducherry", "country": "India" },
+      "amenities": ["WiFi", "Beach Access", "Restaurant"]
+    },
+    "stay": { "checkInDate": "2026-12-14", "checkOutDate": "2026-12-16", "nights": 2 },
+    "room": { "type": "Sea View Room", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 3000, "totalRate": 7080, "taxesAndFees": 1080, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Mumbai Skyline Suites",
+      "chain": "Independent",
+      "propertyType": "Luxury Hotel",
+      "starRating": 5,
+      "location": { "city": "Mumbai", "cityCode": "BOM", "state": "Maharashtra", "country": "India" },
+      "amenities": ["WiFi", "Pool", "Gym"]
+    },
+    "stay": { "checkInDate": "2026-12-17", "checkOutDate": "2026-12-20", "nights": 3 },
+    "room": { "type": "Premium Suite", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 6500, "totalRate": 23010, "taxesAndFees": 3510, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Jaipur Pink City Hotel",
+      "chain": "Independent",
+      "propertyType": "Heritage Hotel",
+      "starRating": 4,
+      "location": { "city": "Jaipur", "cityCode": "JAI", "state": "Rajasthan", "country": "India" },
+      "amenities": ["WiFi", "Pool", "Restaurant"]
+    },
+    "stay": { "checkInDate": "2026-12-21", "checkOutDate": "2026-12-23", "nights": 2 },
+    "room": { "type": "Heritage Room", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 3500, "totalRate": 8260, "taxesAndFees": 1260, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Goa Palm Beach Resort",
+      "chain": "Independent",
+      "propertyType": "Beach Resort",
+      "starRating": 5,
+      "location": { "city": "Goa", "cityCode": "GOI", "state": "Goa", "country": "India" },
+      "amenities": ["WiFi", "Pool", "Beach Access"]
+    },
+    "stay": { "checkInDate": "2026-12-22", "checkOutDate": "2026-12-25", "nights": 3 },
+    "room": { "type": "Garden Villa", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 5800, "totalRate": 20532, "taxesAndFees": 3132, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Hyderabad Pearl Residency",
+      "chain": "Independent",
+      "propertyType": "Business Hotel",
+      "starRating": 3,
+      "location": { "city": "Hyderabad", "cityCode": "HYD", "state": "Telangana", "country": "India" },
+      "amenities": ["WiFi", "Parking", "Gym"]
+    },
+    "stay": { "checkInDate": "2026-12-12", "checkOutDate": "2026-12-14", "nights": 2 },
+    "room": { "type": "Standard Room", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 2600, "totalRate": 6136, "taxesAndFees": 936, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Delhi Capital Grand",
+      "chain": "Independent",
+      "propertyType": "Luxury Hotel",
+      "starRating": 5,
+      "location": { "city": "New Delhi", "cityCode": "DEL", "state": "Delhi", "country": "India" },
+      "amenities": ["WiFi", "Pool", "Spa"]
+    },
+    "stay": { "checkInDate": "2026-12-16", "checkOutDate": "2026-12-19", "nights": 3 },
+    "room": { "type": "Deluxe Suite", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 6000, "totalRate": 21240, "taxesAndFees": 3240, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Kerala Backwater Retreat",
+      "chain": "Independent",
+      "propertyType": "Resort",
+      "starRating": 4,
+      "location": { "city": "Alappuzha", "cityCode": "ALL", "state": "Kerala", "country": "India" },
+      "amenities": ["WiFi", "Lake View", "Restaurant"]
+    },
+    "stay": { "checkInDate": "2026-12-18", "checkOutDate": "2026-12-20", "nights": 2 },
+    "room": { "type": "Backwater View Room", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 3900, "totalRate": 9204, "taxesAndFees": 1404, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Kolkata Heritage Inn",
+      "chain": "Independent",
+      "propertyType": "Heritage Hotel",
+      "starRating": 3,
+      "location": { "city": "Kolkata", "cityCode": "CCU", "state": "West Bengal", "country": "India" },
+      "amenities": ["WiFi", "Restaurant", "Parking"]
+    },
+    "stay": { "checkInDate": "2026-12-13", "checkOutDate": "2026-12-15", "nights": 2 },
+    "room": { "type": "Classic Room", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 2400, "totalRate": 5664, "taxesAndFees": 864, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Manali Snow Peak Resort",
+      "chain": "Independent",
+      "propertyType": "Mountain Resort",
+      "starRating": 4,
+      "location": { "city": "Manali", "cityCode": "KUU", "state": "Himachal Pradesh", "country": "India" },
+      "amenities": ["WiFi", "Mountain View", "Restaurant"]
+    },
+    "stay": { "checkInDate": "2026-12-24", "checkOutDate": "2026-12-27", "nights": 3 },
+    "room": { "type": "Mountain View Room", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 4800, "totalRate": 16992, "taxesAndFees": 2592, "currency": "INR" }
+  },
+  {
+    "hotel": {
+      "name": "Erode City Comfort",
+      "chain": "Independent",
+      "propertyType": "Hotel",
+      "starRating": 3,
+      "location": { "city": "Erode", "cityCode": "ERD", "state": "Tamil Nadu", "country": "India" },
+      "amenities": ["WiFi", "Parking", "Restaurant"]
+    },
+    "stay": { "checkInDate": "2026-12-26", "checkOutDate": "2026-12-28", "nights": 2 },
+    "room": { "type": "Standard Room", "guests": 2, "rooms": 1 },
+    "pricing": { "baseRate": 1800, "totalRate": 4248, "taxesAndFees": 648, "currency": "INR" }
+  }
+]
